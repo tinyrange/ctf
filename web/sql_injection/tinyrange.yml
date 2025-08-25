@@ -1,0 +1,11 @@
+version: 1
+builder: alpine@3.21
+commands:
+    - python3 /root/main.py -h
+files:
+    - main.py
+packages:
+    - python3
+    - py3-flask
+forward_ports:
+    - "5000"
